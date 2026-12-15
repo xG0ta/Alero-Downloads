@@ -1,6 +1,6 @@
 <p align="center"><img src="logo.png" width="128" alt="Alero"></p>
 
-# Alero
+# Alero by Jahir.Emm & RQ
 
 Isla dinámica para Mac: música con reproductor en la pantalla de bloqueo, pendientes, clima, notas,
 ecualizador y más. Requiere macOS 14.4 o posterior.
